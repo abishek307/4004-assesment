@@ -3,6 +3,7 @@ from tkinter import messagebox
 from auth import login
 from data_loader import *
 from data_processor import *
+import tkinter
 
 def start_gui():
 
@@ -18,14 +19,14 @@ def start_gui():
         dash = Toplevel()
         dash.title("Dashboard")
 
-        Button(dash, text="Add Shipment", command=add_shipment_ui).pack(pady=5)
-        Button(dash, text="View Shipments", command=view_shipments_ui).pack(pady=5)
-        Button(dash, text="Delivery Update", command=delivery_ui).pack(pady=5)
-        Button(dash, text="Incident Report", command=incident_ui).pack(pady=5)
-        Button(dash, text="Finance", command=finance_ui).pack(pady=5)
-        Button(dash, text="Inventory", command=inventory_ui).pack(pady=5)
-        Button(dash, text="Warehouse Activity", command=warehouse_ui).pack(pady=5)
-        Button(dash, text="Reports", command=report_ui).pack(pady=5)
+        Button(dash, text="Add Shipment", command=add_shipment_ui).pack(pady=10, padx=200)
+        Button(dash, text="View Shipments", command=view_shipments_ui).pack(pady=10, padx=200)
+        Button(dash, text="Delivery Update", command=delivery_ui).pack(pady=10, padx=200)
+        Button(dash, text="Incident Report", command=incident_ui).pack(pady=10, padx=200)
+        Button(dash, text="Finance", command=finance_ui).pack(pady=10, padx=200)
+        Button(dash, text="Inventory", command=inventory_ui).pack(pady=10, padx=200)
+        Button(dash, text="Warehouse Activity", command=warehouse_ui).pack(pady=10, padx=200)
+        Button(dash, text="Reports", command=report_ui).pack(pady=10, padx=200)
 
     def add_shipment_ui():
         win = Toplevel()
@@ -147,16 +148,16 @@ def start_gui():
 
     root = Tk()
     root.title("Login")
-      welcome = tkinter.Label(root, text="Welcome to Logistics Central System", font=("Arial", 20, "bold")).pack(pady=(0, 100), padx=100)
+    welcome = tkinter.Label(root, text="Welcome to Logistics Central System", font=("Arial", 20, "bold")).pack(pady=(0, 100), padx=100)
 
-    Label(root, text="Username").pack()
+    Label(root, text="Username", font=("Arial", 12)).pack()
     user_entry = Entry(root)
     user_entry.pack()
 
-    Label(root, text="Password").pack()
+    Label(root, text="Password", font=("Arial", 12)).pack()
     pass_entry = Entry(root, show="*")
     pass_entry.pack()
 
-    Button(root, text="Login", command=do_login).pack()
+    Button(root, text="Login", command=do_login,font=("Arial", 10)).pack()
 
     root.mainloop()
